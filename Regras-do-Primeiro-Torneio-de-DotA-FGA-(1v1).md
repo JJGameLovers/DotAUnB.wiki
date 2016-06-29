@@ -2,12 +2,12 @@
 
 ## Links Uteis
 
-* **Página Oficial do Facebook**:
-* **Grupo Oficial do Facebook**:
-* **Página do Evento no Challonge**:
-* **Formulário para Inscrição**:
-* **Perfil do Organizador do Evento**:
-* **E-mail para Contato**:
+* **Página Oficial do Facebook**: <https://www.facebook.com/DotA-UnB-288768548134775/>
+* **Grupo Oficial do Facebook**: <https://www.facebook.com/groups/1179959715381577/>
+* **Página do Evento no Challonge**: <http://challonge.com/1DotAFGA>
+* **Formulário para Inscrição**: <http://goo.gl/forms/m3vxP4o1DZrBY3UB3>
+* **Perfil do Organizador do Evento**: <http://steamcommunity.com/id/arkye>
+* **E-mail para Contato**: arkye@hotmail.com.br
 
 ## Sumário
 
@@ -106,7 +106,7 @@
 ### Regras Gerais
 
 1. É declarado perdedor de uma partida quem:
-	1. Perder 01 torre prmieiro ou;
+	1. Perder 01 torre primeiro ou;
 	1. Morrer 02 vezes primeiro.
 1. Todo jogador começa com 01 courier;
 1. É permitido:
