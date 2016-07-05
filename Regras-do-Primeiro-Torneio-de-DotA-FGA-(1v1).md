@@ -118,7 +118,7 @@
 ### Seleção de Heróis
 
 1. Cada jogador está limitado a escolher apenas uma vez um determinado herói, durante todo o evento;
-1. O jogador assume total responsabilidade em administrar as escolhas do heró. Caso ocorra uma partida onde, propositalmente, um jogador escolhe um herói já escolhido previamente, o mesmo perderá a partida, independente do resultado;
+1. O jogador assume total responsabilidade em administrar as escolhas do herói. Caso ocorra uma partida onde, propositalmente, um jogador escolhe um herói já escolhido previamente, o mesmo perderá a partida, independente do resultado;
 1. Não é permitido a escolha do herói Shadow Fiend;
 1. Em partidas de desempate apenas o herói Shadow Fiend deverá ser escolhido;
 1. Antes do início do jogo deverá definido entre os jogadores quem escolherá o herói primeiro;
